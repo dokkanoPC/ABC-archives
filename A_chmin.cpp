@@ -20,7 +20,19 @@ void Show(const std::vector<int>& v)
 }
 int main()
 {
-  int N, X;
+  int N, X, a;
   std::cin >> N >> X;
-  std::vector<int> v(N);
+  for(int i= 0; i < N; i++)
+  {
+    std::cin >> a;
+    if(a < X)
+    {
+      X= a;
+      std::cout << 1 << '\n';
+    }
+    else
+    {
+      std::cout << 0 << '\n';
+    }
+  }
 }
